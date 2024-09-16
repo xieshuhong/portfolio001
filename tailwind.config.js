@@ -34,7 +34,7 @@ module.exports = withMT({
         xs: "450px",
       },
       backgroundImage: {
-        "hero-pattern": "url('/src/assets/hero.jpg')",
+        "hero-pattern": "url('/src/assets/hero.svg')",
       },
     },
   },

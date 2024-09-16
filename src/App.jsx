@@ -23,15 +23,10 @@ const App = () => {
           <BoxStackSection />
           <Experience />
           <Works />
-          {/* <Card /> */}
-          {/* <Tech /> */}
-          {/* <Feedbacks /> */}
           <div className='relative z-0'>
             <StarsCanvas />
-            {/* <InfiniteScrollAnimation /> */}
             <CardTab />
             <Contact />
-            {/* <MacOSDockSection /> */}
           </div>
         </div>
       </BrowserRouter>
