@@ -6,15 +6,5 @@ export default defineConfig({
   plugins: [react()],
   define: {
     'process.env': {}
-  },
-  build: {
-    outDir: 'build',
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom'],
-        },
-      },
-    },
   }
 })
