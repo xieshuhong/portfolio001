@@ -9,6 +9,7 @@ export default defineConfig({
   },
   build: {
     rollupOptions: {
+      outDir: 'build',
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom'],

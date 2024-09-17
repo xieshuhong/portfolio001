@@ -64,9 +64,6 @@ const Experience = () => {
         <p className={`${styles.sectionSubText} text-center`}>
           What I have done so far
         </p>
-        {/* <h2 className={`${styles.sectionHeadText} text-center`}>
-          Work Experience.
-        </h2> */}
         <div className="flex justify-center text-4xl mt-2">
           <AnimatedText text={'Work Experience'} />
         </div>
