@@ -1,3 +1,4 @@
+
 version: 0.2
 
 phases:
@@ -11,8 +12,19 @@ phases:
       - echo Building the Docker image...
       - docker build -t $IMAGE_REPO_NAME:$IMAGE_TAG .
       - docker tag $IMAGE_REPO_NAME:$IMAGE_TAG $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com/$IMAGE_REPO_NAME:$IMAGE_TAG
+      # This is where you build your frontend app
+      - npm install
+      - npm run build # For React apps, this creates the 'build' directory
   post_build:
     commands:
       - echo Build completed on `date`
       - echo Pushing the Docker image...
       - docker push $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com/$IMAGE_REPO_NAME:$IMAGE_TAG
+
+artifacts:
+  baseDirectory: build # Assuming React's build directory is 'build'
+  files:
+    - '**/*'
+cache:
+  paths:
+    - node_modules/**/*
