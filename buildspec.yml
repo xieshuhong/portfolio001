@@ -1,14 +1,15 @@
-version: 0.2
+version: 1
+frontend:
   phases:
     preBuild:
       commands:
-        - npm install
+        - npm ci
     build:
       commands:
         - npm run build
-        - echo "built................."
   artifacts:
-    baseDirectory: /dist
+    # IMPORTANT - Please verify your build output directory
+    baseDirectory: dist
     files:
       - '**/*'
   cache:
