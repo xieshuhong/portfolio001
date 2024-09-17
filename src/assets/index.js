@@ -27,7 +27,7 @@ import chat from "./chat.png";
 import summarize from "./summarize.png";
 
 // About
-import fullstack from "./about/fullstack.svg";
+import sefie from "./sefie.jpg";
 import frontend from "./about/frontend.svg";
 import stockmarket1 from "./about/stockmarket1.svg";
 import python1 from "./about/python1.svg";
@@ -39,7 +39,7 @@ export {
   stockmarket1,
   frontend,
   python1,
-  fullstack,
+  sefie,
   summarize,
   animazing,
   chat,

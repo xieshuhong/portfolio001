@@ -17,7 +17,6 @@ import {
   animazing,
   chat,
   summarize,
-  fullstack,
   frontend,
   python1,
   stockmarket1,
@@ -47,10 +46,6 @@ export const navLinks = [
 ];
 
 const services = [
-  {
-    title: "Full Stack Web Developer",
-    icon: fullstack,
-  },
   {
     title: "Frontend Designer",
     icon: frontend,

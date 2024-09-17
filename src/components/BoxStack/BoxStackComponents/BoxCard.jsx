@@ -63,39 +63,6 @@ export default function BoxCard({ drag, frontCard, index, setIndex }) {
             : { scale: { duration: 0.2 }, opacity: { duration: 0.4 } }
         }
       >
-        <motion.div
-          className="w-72 h-72 bg-light-blue-300 rounded-3xl items-center justify-center flex shadow-card"
-          style={{
-            scale,
-          }}
-        >
-
-          {services.map((service, serviceIndex) => (
-            <motion.div
-              key={serviceIndex}
-              className="text-center"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-            >
-              {serviceIndex === index % services.length && (
-                <>
-                  <div
-                    className='text-black font-bold text-lg'
-                  >
-                    {service.title}
-                  </div>
-                  <div className=' mt-5 flex justify-center items-center'>
-                    {/* Render the PNG icon as an image */}
-                    <img src={service.icon} alt={service.title}
-                      width="150px"
-                      height="100px"
-                    />
-                  </div>
-                </>
-              )}
-            </motion.div>
-          ))}
-        </motion.div>
       </motion.div>
     </>
   );
