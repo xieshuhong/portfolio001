@@ -4,7 +4,7 @@ import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
 import freelance from "./freelance.jpg";
-import rv from "./rv.png";
+import delixi from "./delixi.jpg"
 
 import css from "./tech/css.png";
 import git from "./tech/git.png";
@@ -22,7 +22,7 @@ import java from "./tech/java.png";
 
 // Projects
 import stockmarket from "./stockmarket.jpeg";
-import animazing from "./animazing.png";
+import meinergy from "./meinergy.jpg";
 import chat from "./chat.png";
 import summarize from "./summarize.png";
 
@@ -41,13 +41,13 @@ export {
   python1,
   sefie,
   summarize,
-  animazing,
+  meinergy,
   chat,
   stockmarket,
   logo,
   s,
   freelance,
-  rv,
+  delixi,
   github,
   menu,
   close,
