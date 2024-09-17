@@ -5,11 +5,10 @@ version: 0.2
         - npm ci
     build:
       commands:
-        - mkdir -p build/output
         - npm run build
         - echo "built................."
   artifacts:
-    baseDirectory: build/output
+    baseDirectory: dist
     files:
       - '**/*'
   cache:
