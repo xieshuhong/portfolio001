@@ -3,8 +3,9 @@ import s from "./s.png";
 import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
-import freelance from "./freelance.jpg";
-import delixi from "./delixi.jpg"
+import data from "./data.jpg";
+import delixi from "./delixi.jpg";
+import spider from './spider.png';
 
 import css from "./tech/css.png";
 import git from "./tech/git.png";
@@ -46,8 +47,9 @@ export {
   stockmarket,
   logo,
   s,
-  freelance,
+  data,
   delixi,
+  spider,
   github,
   menu,
   close,
