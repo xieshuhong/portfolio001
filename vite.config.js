@@ -8,8 +8,8 @@ export default defineConfig({
     'process.env': {}
   },
   build: {
+    outDir: 'build',
     rollupOptions: {
-      outDir: 'build',
       output: {
         manualChunks: {
           vendor: ['react', 'react-dom'],
