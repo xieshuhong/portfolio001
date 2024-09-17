@@ -8,8 +8,9 @@ import {
   mongodb,
   git,
   threejs,
-  freelance,
+  data,
   delixi,
+  spider,
   python,
   github,
   java,
@@ -114,16 +115,13 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Freelance Developer",
-    company_name: "Freelance",
-    icon: freelance,
+    title: "Software Developer",
+    company_name: "Data for Good YYC",
+    icon: data,
     iconBg: "#383E56",
-    date: "Jan 2023 - Present",
+    date: "Apr 2024 - Jun 2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Analyze event locations against student campus distributions to find the most accessible spots.",
     ],
   },
   {
@@ -146,6 +144,16 @@ const experiences = [
     points: [
       "Designed and developed the owlEye system, efficiently controlling various infrastructure devices (diesel generators, rectifiers, solar panels, air-conditioning, batteries, access control).",
       "Utilized OpenLayers for GIS MAP to showcase equipment defects and provided real-time energy usage analysis, historical trend analysis, and multiple energy distribution insights.",
+    ],
+  },
+  {
+    title: "Frontend Web Developer",
+    company_name: "Wanfeng Co. Ltd.",
+    icon: spider,
+    iconBg: "#fff",
+    date: "Feb 2017 - Mar 2018",
+    points: [
+      "Created user management for easy registration and account handling, streamlined order processing covering placement, tracking, and status updates, and integrated review modules for user feedback on products and experiences."
     ],
   },
 ];
@@ -178,32 +186,6 @@ const testimonials = [
 ];
 
 const projects = [
-  // {
-  //   name: "Animazing - Frontend Animation Showcase",
-  //   description:
-  //     "This project was created to showcase my animation and front-end skills. The colors, animations, and transitions are inspired by some of the most well used software, applications and websites.",
-  //   tags: [
-  //     {
-  //       name: "react",
-  //       color: "blue-text-gradient",
-  //     },
-  //     // {
-  //     //   name: "javascript",
-  //     //   color: "green-text-gradient",
-  //     // },
-  //     {
-  //       name: "tailwind",
-  //       color: "pink-text-gradient",
-  //     },
-  //     {
-  //       name: "framer-motion",
-  //       color: "orange-text-gradient",
-  //     },
-  //   ],
-  //   image: animazing,
-  //   source_code_link: "https://shivxmr-animazing.netlify.app/",
-  //   deployment_link: "https://shivxmr-animazing.netlify.app",
-  // },
   {
     name: "SUMZ - Summarize Articles",
     description:
