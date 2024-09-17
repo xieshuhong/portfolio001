@@ -3,8 +3,6 @@ import { BrowserRouter } from "react-router-dom";
 
 import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works, StarsCanvas, CardTab } from "./components";
 
-// import InfiniteScrollAnimation from "./components/Skills/InfiniteScrollAnimation";
-// import Card from "./components/Card";
 import MacOSDockSection from "./components/MacOSDock/MacOSDockSection";
 import BoxStackSection from './components/BoxStack/BoxStackSection';
 
