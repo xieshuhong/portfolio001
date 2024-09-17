@@ -20,7 +20,6 @@ const App = () => {
             <Hero />
           </div>
           <About />
-          <BoxStackSection />
           <Experience />
           <Works />
           <div className='relative z-0'>
