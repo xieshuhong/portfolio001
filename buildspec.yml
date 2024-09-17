@@ -1,32 +1,17 @@
-version: 1
-env:
-  variables:
-    key: value
-backend:
+version: 0.2
   phases:
     preBuild:
       commands:
-        - echo "No pre-build commands for backend"
-    build:
-      commands:
-        - echo "No build commands for backend"
-    postBuild:
-      commands:
-        - echo "No post-build commands for backend"
-frontend:
-  phases:
-    preBuild:
-      commands:
-        - cd react-app
         - npm ci
     build:
       commands:
+        - mkdir -p build/output
         - npm run build
+        - echo "built................."
   artifacts:
-    baseDirectory: build
+    baseDirectory: build/output
     files:
       - '**/*'
-    discard-paths: yes
   cache:
     paths:
       - node_modules/**/*
