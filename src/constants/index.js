@@ -215,8 +215,6 @@ const projects = [
 
     ],
     image: summarize,
-    // source_code_link: "https://github.com/shivxmr/ai-summarizer",
-    // deployment_link: "https://shivxmr-ai-summarizer.netlify.app/",
   },
   {
     name: "OwlEye Smart Control and Monitoring System",
@@ -248,29 +246,59 @@ const projects = [
     deployment_link: "https://projects-portfolio-omega.vercel.app/iot_platform",
   },
   {
-    name: "Stock Price Predictor",
+    name: "IoT-Enabled Smart Metering System",
     description:
-      "Predicted the price of the S&P500 stock market index. Created an initial ML Model to estimate accuracy, then built a backtesting engine to more accurately measure accuracy & to further improve the accuracy.",
+      "Integrated IoT devices using MQTT for real-time communication, and implemented an IoT-enabled smart metering system encompassing power modules, voltage, current sampling and alarms," +
+      "it achieved 30% reduction in power usage per household",
     tags: [
       {
-        name: "python",
+        name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "jupyter",
+        name: "MySQL",
         color: "green-text-gradient",
       },
       {
-        name: "yfinance",
+        name: "Tailwind",
         color: "pink-text-gradient",
       },
       {
-        name: "scikit-learn",
+        name: "MQTT",
+        color: "green-pink-gradient",
+      },
+      {
+        name: "Docker",
+        color: "orange-text-gradient",
+      },
+
+    ],
+    image: summarize,
+  },
+  {
+    name: "Energy Consumption System",
+    description:
+      "It tracks and reports the annual electricity energy consumption figures in different industry, offering a comprehensive view of the energy landscape in some regions",
+    tags: [
+      {
+        name: "Angular",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Java Spring Boot",
+        color: "green-text-gradient",
+      },
+      {
+        name: "MySQL",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "Ngnix",
         color: "orange-text-gradient",
       },
     ],
     image: stockmarket,
-    source_code_link: "https://github.com/shivxmr/Stock-Price-Predictor",
+    deployment_link: "https://projects-portfolio-omega.vercel.app/big_data",
   },
 ];
 
