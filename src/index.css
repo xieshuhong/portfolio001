@@ -148,21 +148,15 @@
 }
 
 
-@media only screen and (device-width: 390px) and (device-height: 844px){
-  /* .h-screen{
-    height: 115vh;
-  }
-  .h-additional {
-    height: 155vh;
-  } */
+/* @media only screen and (device-width: 390px) and (device-height: 844px){
 
-  .h-screen {
+  .h-screen { 
     height: calc(120vh + env(safe-area-inset-bottom)) !important;
   }
   .h-additional {
     height: calc(155vh + env(safe-area-inset-bottom)) !important;
   }
-}
+} */
 
 @media (device-width: 412px){
   .h-screen{
@@ -218,7 +212,77 @@
   }
 }
 
-@media (device-width: 414px){
+/* 1179×2556 pixels at 460ppi iPhone 15 and 15 Pro*/
+@media only screen 
+    and (width: 393px) 
+    and (height: 852px) 
+    and (-webkit-device-pixel-ratio: 3) {
+      .h-screen{
+        height: 120vh;
+      }
+      .h-additional {
+        height: 155vh;
+      }
+}
+
+
+/* 1284×2778 pixels at 460ppi iPhone 15 Plus and 15 Pro Max*/
+@media only screen 
+    and (width: 430px) 
+    and (height: 932px) {
+      .h-screen{
+        height: 105vh;
+      }
+      .h-additional {
+        height: 130vh;
+      }
+}
+
+/* 1170×2532 pixels at 460ppi iPhone 14*/
+@media only screen 
+    and (width: 390px) 
+    and (height: 844px) {
+      .h-screen{
+        height: 120vh;
+      }
+      .h-additional {
+        height: 155vh;
+      }
+}
+
+
+/* 1284×2778 pixels at 458ppi iPhone 14 Plus*/
+@media only screen 
+    and (width: 428px) 
+    and (height: 926px) { 
+      .h-screen{
+        height: 75vh;
+      }
+      .h-additional {
+        height: 85vh;
+      }
+      .custom-bottom{
+        padding-bottom: 4rem;
+      }
+}
+
+
+/* 1242×2688 pixels at 458ppi iPhone 11 Pro Max*/
+@media only screen 
+    and (width: 414px) 
+    and (height: 896px) {
+      .h-screen{
+        height: 75vh;
+      }
+      .h-additional {
+        height: 85vh;
+      }
+      .custom-bottom{
+        padding-bottom: 4rem;
+      }
+}
+
+/* @media (device-width: 414px){
   .h-screen{
     height: 75vh;
   }
@@ -228,7 +292,7 @@
   .custom-bottom{
     padding-bottom: 4rem;
   }
-}
+} */
 
 @media (device-width: 853px){
   .h-screen{
@@ -254,7 +318,7 @@
   }
 } */
 
-@media (device-width: 414px){
+/* @media (device-width: 414px){
   .h-screen{
     height: 110vh;
   }
@@ -262,6 +326,39 @@
     height: 140vh;
   }
   
+} */
+/* 828×1792 pixels at 326ppi iPhone 11*/
+@media only screen 
+    and (width: 414px) 
+    and (height: 896px) {
+      .h-screen{
+        height: 110vh;
+      }
+      .h-additional {
+        height: 140vh;
+      }
+}
+
+/* 750×1334 pixels at 326ppi iPhone SE*/
+@media only screen and (device-width: 375px) and (device-height: 667px) {
+      .h-screen{
+        height: 160vh;
+      }
+      .h-additional {
+        height: 205vh;
+      }
+}
+
+/* 1080×2340 pixels at 476ppi iPhone 13 Mini*/
+@media only screen 
+    and (device-width: 375px) 
+    and (device-height: 845px) {
+      .h-screen{
+        height: 160vh;
+      }
+      .h-additional {
+        height: 205vh;
+      }
 }
 
 @media (device-width: 344px){
@@ -274,15 +371,16 @@
   
 }
 
-@media (min-device-width: 375px) and (max-device-width: 375px){
+
+
+/* @media (min-device-width: 375px) and (max-device-width: 375px){
   .h-screen{
     height: 155vh;
   }
   .h-additional {
     height: 205vh;
   }
-  
-}
+} */
 
 @media (max-device-width: 320px){
   .h-screen{
