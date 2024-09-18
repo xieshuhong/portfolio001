@@ -242,8 +242,7 @@
 
 @media only screen
      and (width: 390px) 
-     and (device-height: 844px)
-     and (-webkit-device-pixel-ratio: 3) {
+     and (device-height: 844px) {
       .h-screen{
         height: 120vh;
       }

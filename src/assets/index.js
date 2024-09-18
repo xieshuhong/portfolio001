@@ -26,6 +26,7 @@ import energy from "./energy.jpg";
 import meinergy from "./meinergy.jpg";
 import chat from "./chat.png";
 import summarize from "./summarize.png";
+import plane from "./plane.png";
 
 // About
 import sefie from "./sefie.jpg";
@@ -46,6 +47,7 @@ export {
   chat,
   energy,
   logo,
+  plane,
   s,
   data,
   delixi,

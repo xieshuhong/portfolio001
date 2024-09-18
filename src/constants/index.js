@@ -21,6 +21,7 @@ import {
   frontend,
   python1,
   stockmarket1,
+  plane,
 } from "../assets";
 
 export const navLinks = [
@@ -273,7 +274,7 @@ const projects = [
       },
 
     ],
-    image: summarize,
+    image: plane,
   },
   {
     name: "Energy Consumption System",
