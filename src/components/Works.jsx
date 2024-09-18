@@ -19,7 +19,7 @@ const ProjectCard = ({
   deployment_link,
 }) => {
   return (
-    <motion.div variants={fadeIn("up", "spring", 0.5, 0.75)}>
+    <motion.div variants={fadeIn("up", "spring", 0.2, 0.75)}>
       <div
         options={{
           max: 45,

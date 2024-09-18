@@ -94,7 +94,6 @@ const Contact = () => {
         className='flex-[0.75] bg-black-100 p-8 rounded-2xl custom-bottom'
       >
         <p className={styles.sectionSubText}>Let's Get in touch</p>
-        {/* <h3 className={styles.sectionHeadText}>Contact Me</h3> */}
         <div className="text-4xl" >
           <AnimatedText text={'Contact Me'} />
         </div>
