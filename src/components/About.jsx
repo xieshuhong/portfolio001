@@ -10,7 +10,7 @@ import { styles } from "../styles";
 
 const About = () => {
   return (
-      <section className={`w-full h-screen mx-auto`}> 
+      <section className={`w-full h-additional mx-auto`}> 
           <div
             className={`absolute inset-0 bottom-[600px]  max-w-7xl mx-auto ${styles.paddingX} flex flex-row items-start gap-5`}
           >
@@ -23,7 +23,7 @@ const About = () => {
               </motion.div>
             </div>
             <div
-              className={`absolute inset-0 top-[120px]  max-w-7xl mx-auto flex flex-row items-start gap-5`}
+              className={`absolute inset-0 top-[120px]  max-w-7xl mx-auto ${styles.paddingX} flex flex-row items-start gap-5`}
             >
               <div className='flex flex-col justify-center items-center mt-5'>
                 <div className='w-5 h-5 rounded-full bg-[#915EFF]' />

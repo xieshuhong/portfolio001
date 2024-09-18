@@ -122,20 +122,22 @@
 
 @media (width <= 400px){
   .h-screen{
-    height: 145vh;
+    height: 120vh;
   }
-  
+  .h-additional {
+    height: 155vh;
+  }
 }
 
 @media (width > 400px){
   .h-screen{
     height: 100vh;
   }
+  .h-additional {
+    height: 100vh;
+  }
   
 }
-/* .h-additional {
-  height: 130vh;
-} */
 
 /* canvas- styles */
 .canvas-loader {

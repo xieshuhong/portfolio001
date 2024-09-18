@@ -5,7 +5,7 @@ const Card = () => {
         <div className='flex flex-wrap xl:mt-12 justify-center mt-10'>
             <CardItem
                 heading='Programming Languages'
-                items={['TypeScript', 'JavaScript', 'Java', 'Python']}
+                items={['JavaScript', 'TypeScript', 'Java', 'Python']}
             />
             <CardItem
                 heading='Frameworks & Libraries'

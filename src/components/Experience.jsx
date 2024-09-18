@@ -61,9 +61,6 @@ const Experience = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
-        <p className={`${styles.sectionSubText} text-center`}>
-          What I have done so far
-        </p>
         <div className="flex justify-center text-4xl mt-2">
           <AnimatedText text={'Work Experience'} />
         </div>
