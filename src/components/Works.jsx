@@ -96,7 +96,6 @@ const Works = () => {
     <>
       <motion.div variants={textVariant()}>
         <p className={`${styles.sectionSubText} `}>My work</p>
-        {/* <h2 className={`${styles.sectionHeadText}`}>Projects.</h2> */}
         <div className="text-4xl mt-2 mb-6">
           <AnimatedText text={'Projects'} />
         </div>
@@ -104,7 +103,7 @@ const Works = () => {
 
       <div className='w-full flex'>
         <motion.p
-          variants={fadeIn("", "", 0.1, 1)}
+          variants={fadeIn("up", "", 0, 1)}
           className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'
         >
         The following projects showcase my skills and experience through real-world examples of my work. 
