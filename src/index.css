@@ -148,16 +148,6 @@
 }
 
 
-/* @media only screen and (device-width: 390px) and (device-height: 844px){
-
-  .h-screen { 
-    height: calc(120vh + env(safe-area-inset-bottom)) !important;
-  }
-  .h-additional {
-    height: calc(155vh + env(safe-area-inset-bottom)) !important;
-  }
-} */
-
 @media (device-width: 412px){
   .h-screen{
     height: 112vh;
@@ -239,9 +229,21 @@
 }
 
 /* 1170×2532 pixels at 460ppi iPhone 14*/
-@media only screen 
+/* @media only screen 
     and (width: 390px) 
     and (height: 844px) {
+      .h-screen{
+        height: 120vh;
+      }
+      .h-additional {
+        height: 155vh;
+      }
+} */
+
+@media only screen
+     and (width: 390px) 
+     and (device-height: 844px)
+     and (-webkit-device-pixel-ratio: 3) {
       .h-screen{
         height: 120vh;
       }
