@@ -120,16 +120,16 @@
 
 
 
-@media (width <= 500px){
+@media (width <= 700px){
   .h-screen{
-    height: 120vh;
+    height: 115vh;
   }
   .h-additional {
-    height: 155vh;
+    height: 145vh;
   }
 }
 
-@media (width > 500px){
+@media (width > 700px){
   .h-screen{
     height: 100vh;
   }
