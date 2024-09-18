@@ -119,31 +119,13 @@
 
 
 .h-screen {
-  height: 100vh;
+  height: 100vh !important;
 }
 
 .h-additional {
-  height: 100vh;
+  height: 100vh !important;
 }
 
-
-/* @media (max-device-width: 700px){
-  .h-screen{
-    height: 115vh;
-  }
-  .h-additional {
-    height: 145vh;
-  }
-}
-
-@media (min-device-width: 700px){
-  .h-screen{
-    height: 100vh;
-  }
-  .h-additional {
-    height: 100vh;
-  }
-} */
 
 @media (max-device-width: 360px){
   .h-screen{
@@ -224,10 +206,10 @@
 
 @media (device-width: 1024px) and (device-height: 600px){
   .h-screen{
-    height: 120vh;
+    height: 120vh !important;
   }
   .h-additional {
-    height: 120vh;
+    height: 120vh !important;
   }
   .custom-bottom{
     padding-bottom: 6rem;
@@ -240,10 +222,10 @@
     and (height: 852px) 
     and (-webkit-device-pixel-ratio: 3) {
       .h-screen{
-        height: 120vh;
+        height: 120vh !important;
       }
       .h-additional {
-        height: 155vh;
+        height: 155vh !important;
       }
 }
 
@@ -253,10 +235,10 @@
     and (width: 430px) 
     and (height: 932px) {
       .h-screen{
-        height: 105vh;
+        height: 105vh !important;
       }
       .h-additional {
-        height: 130vh;
+        height: 130vh !important;
       }
 }
 
@@ -265,10 +247,10 @@
      and (width: 390px) 
      and (device-height: 844px) {
       .h-screen{
-        height: 120vh;
+        height: 120vh !important;
       }
       .h-additional {
-        height: 155vh;
+        height: 155vh !important;
       }
 }
 
@@ -278,10 +260,10 @@
     and (width: 428px) 
     and (height: 926px) { 
       .h-screen{
-        height: 75vh;
+        height: 75vh !important;
       }
       .h-additional {
-        height: 85vh;
+        height: 85vh !important;
       }
       .custom-bottom{
         padding-bottom: 4rem;
@@ -294,10 +276,10 @@
     and (width: 414px) 
     and (height: 896px) {
       .h-screen{
-        height: 75vh;
+        height: 75vh !important;
       }
       .h-additional {
-        height: 85vh;
+        height: 85vh !important;
       }
       .custom-bottom{
         padding-bottom: 4rem;
