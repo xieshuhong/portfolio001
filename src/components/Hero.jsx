@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { fadeIn} from "../utils/motion";
 import { SectionWrapper } from "../hoc";
-import { styles } from "../styles";
 import { personalData } from "../utils/data/personal-data";
 import { BsGithub, BsLinkedin } from "react-icons/bs";
 import { RiContactsFill } from "react-icons/ri";
@@ -13,7 +12,7 @@ const Hero = () => {
           <div className="grid grid-cols-1 items-start lg:grid-cols-2 lg:gap-12 gap-y-8">
             <div className="order-2 lg:order-1 flex flex-col items-start justify-center p-2 pb-20 md:pb-10 lg:pt-10">
               <div className="flex flex-row">
-                  <motion.div variants={fadeIn("", "", 1, 0.8)}>
+                  <motion.div variants={fadeIn("down", "", 1, 0.8)}>
                       <div className='flex flex-col justify-center items-center mt-5'>
                         <div className='w-5 h-5 rounded-full bg-[#915EFF]' />
                         <div className='w-1 sm:h-80 h-40 violet-gradient' />
