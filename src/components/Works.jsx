@@ -36,7 +36,7 @@ const ProjectCard = ({
             className='w-full h-full object-cover rounded-2xl'
           />
 
-          <div className='absolute inset-0 flex justify-end m-3 card-img_hover'>
+          {/* <div className='absolute inset-0 flex justify-end m-3 card-img_hover'>
             <div
               onClick={() => window.open(source_code_link, "_blank")}
               className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
@@ -47,7 +47,7 @@ const ProjectCard = ({
                 className='w-1/2 h-1/2 object-contain'
               />
             </div>
-          </div>
+          </div> */}
         </div>
 
         {/* Name and description */}
@@ -78,7 +78,7 @@ const ProjectCard = ({
               rel="noopener noreferrer"
               className="inline-block bg-blue-500 hover:bg-blue-700 text-gray-50 font-semibold py-2 px-4 rounded-lg shadow-lg transition duration-300 transform hover:-translate-y-1 hover:scale-110 text-sm"
             >
-              View Deployment
+              View Details
             </a>
           </div>
         )}

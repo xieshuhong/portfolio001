@@ -187,59 +187,65 @@ const testimonials = [
 
 const projects = [
   {
-    name: "SUMZ - Summarize Articles",
+    name: "IoT-Enabled Smart Metering System",
     description:
-      "Simplify your reading with Summize, an open-source article summarizer that transforms lengthy articles into clear and concise summaries.",
+      "Integrated IoT devices using MQTT for real-time communication, and implemented an IoT-enabled smart metering system encompassing power modules, voltage, current sampling and alarms," +
+      "it achieved 30% reduction in power usage per household",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "api",
+        name: "MySQL",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "Tailwind",
         color: "pink-text-gradient",
       },
       {
-        name: "open-source",
+        name: "MQTT",
+        color: "green-pink-gradient",
+      },
+      {
+        name: "Docker",
         color: "orange-text-gradient",
       },
+
     ],
     image: summarize,
-    source_code_link: "https://github.com/shivxmr/ai-summarizer",
-    deployment_link: "https://shivxmr-ai-summarizer.netlify.app/",
+    // source_code_link: "https://github.com/shivxmr/ai-summarizer",
+    // deployment_link: "https://shivxmr-ai-summarizer.netlify.app/",
   },
   {
-    name: "MERN Stack Chat App",
+    name: "OwlEye Smart Control and Monitoring System",
     description:
-      "A dynamic chat application developed using the MERN stack and Socket.io. With robust features like authentication, JWT integration, and Bcrypt.js encryption, this app delivers secure and real-time communication.",
+      "The IoT system designed to enhance energy management efficiency and reliability, offering real-time monitoring and control over various infrastructure devices.",
     tags: [
       {
-        name: "react",
+        name: "Angular",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "PostgreSQL",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "ECharts",
         color: "pink-text-gradient",
       },
       {
-        name: "node js",
+        name: "Java Spring Boot,",
         color: "orange-text-gradient",
       },
-      // {
-      //   name: "express js",
-      //   color: "white-text-gradient",
-      // },
+      {
+        name: "AWS",
+        color: "white-text-gradient",
+      },
     ],
     image: chat,
-    source_code_link: "https://github.com/shivxmr/MERN-Chat-App",
+    deployment_link: "https://projects-portfolio-omega.vercel.app/iot_platform",
   },
   {
     name: "Stock Price Predictor",
