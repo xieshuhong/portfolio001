@@ -14,7 +14,7 @@ import {
   python,
   github,
   java,
-  stockmarket,
+  energy,
   meinergy,
   chat,
   summarize,
@@ -297,7 +297,7 @@ const projects = [
         color: "orange-text-gradient",
       },
     ],
-    image: stockmarket,
+    image: energy,
     deployment_link: "https://projects-portfolio-omega.vercel.app/big_data",
   },
 ];

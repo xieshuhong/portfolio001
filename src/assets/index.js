@@ -22,7 +22,7 @@ import python from "./tech/python.png";
 import java from "./tech/java.png";
 
 // Projects
-import stockmarket from "./stockmarket.jpeg";
+import energy from "./energy.jpg";
 import meinergy from "./meinergy.jpg";
 import chat from "./chat.png";
 import summarize from "./summarize.png";
@@ -44,7 +44,7 @@ export {
   summarize,
   meinergy,
   chat,
-  stockmarket,
+  energy,
   logo,
   s,
   data,
