@@ -247,29 +247,29 @@ const projects = [
     deployment_link: "https://projects-portfolio-omega.vercel.app/iot_platform",
   },
   {
-    name: "IoT-Enabled Smart Metering System",
+    name: "Flight Schedule System",
     description:
-      "Integrated IoT devices using MQTT for real-time communication, and implemented an IoT-enabled smart metering system encompassing power modules, voltage, current sampling and alarms," +
-      "it achieved 30% reduction in power usage per household",
+      "Developed and maintained a flight schedule system that simulates ticket inquiries and bookings" +
+      "Debugged software issues and performed problem resolutions to meet project deadlines",
     tags: [
       {
-        name: "react",
+        name: "C#",
         color: "blue-text-gradient",
       },
       {
-        name: "MySQL",
+        name: ".NET MAUI",
         color: "green-text-gradient",
       },
       {
-        name: "Tailwind",
+        name: "ASP.NET",
         color: "pink-text-gradient",
       },
       {
-        name: "MQTT",
+        name: "MySQL",
         color: "green-pink-gradient",
       },
       {
-        name: "Docker",
+        name: "Azure",
         color: "orange-text-gradient",
       },
 
