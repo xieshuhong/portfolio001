@@ -149,11 +149,18 @@
 
 
 @media (device-width: 390px) and (device-height: 844px){
-  .h-screen{
+  /* .h-screen{
     height: 115vh;
   }
   .h-additional {
     height: 155vh;
+  } */
+
+  .h-screen {
+    height: calc(115vh + env(safe-area-inset-bottom)) !important;
+  }
+  .h-additional {
+    height: calc(155vh + env(safe-area-inset-bottom)) !important;
   }
 }
 
