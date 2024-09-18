@@ -148,7 +148,7 @@
 }
 
 
-@media (device-width: 390px){
+@media (device-width: 390px) and (device-height: 844px){
   .h-screen{
     height: 115vh;
   }
@@ -234,6 +234,18 @@
     padding-bottom: 10rem;
   }
 }
+
+/* @media (device-width: 390px){
+  .h-screen{
+    height: 75vh;
+  }
+  .h-additional {
+    height: 85vh;
+  }
+  .custom-bottom{
+    padding-bottom: 10rem;
+  }
+} */
 
 @media (device-width: 414px){
   .h-screen{
