@@ -91,7 +91,7 @@ const Contact = () => {
     >
       <motion.div
         variants={slideIn("left", "tween", 0.2, 1)}
-        className='flex-[0.75] bg-black-100 p-8 rounded-2xl'
+        className='flex-[0.75] bg-black-100 p-8 rounded-2xl custom-bottom'
       >
         <p className={styles.sectionSubText}>Let's Get in touch</p>
         {/* <h3 className={styles.sectionHeadText}>Contact Me</h3> */}

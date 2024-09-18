@@ -120,7 +120,7 @@
 
 
 
-@media (width <= 700px){
+@media (max-device-width: 700px){
   .h-screen{
     height: 115vh;
   }
@@ -129,15 +129,151 @@
   }
 }
 
-@media (width > 700px){
+@media (min-device-width: 700px){
   .h-screen{
     height: 100vh;
   }
   .h-additional {
     height: 100vh;
   }
+}
+
+@media (max-device-width: 360px){
+  .h-screen{
+    height: 145vh;
+  }
+  .h-additional {
+    height: 190vh;
+  }
+}
+
+
+@media (device-width: 390px){
+  .h-screen{
+    height: 115vh;
+  }
+  .h-additional {
+    height: 155vh;
+  }
+}
+
+@media (device-width: 412px){
+  .h-screen{
+    height: 112vh;
+  }
+  .h-additional {
+    height: 145vh;
+  }
+}
+
+@media (device-width: 540px){
+  .h-screen{
+    height: 130vh;
+  }
+  .h-additional {
+    height: 145vh;
+  }
+}
+
+@media (device-width: 912px){
+  .h-screen{
+    height: 68vh;
+  }
+  .h-additional {
+    height: 70vh;
+  }
+}
+
+@media (device-width: 1024px) and (device-height: 1366px){
+  .h-screen{
+    height: 60vh;
+  }
+  .h-additional {
+    height: 60vh;
+  }
+  .custom-bottom{
+    padding-bottom: 6rem;
+  }
+}
+
+
+
+
+@media (device-width: 1024px) and (device-height: 600px){
+  .h-screen{
+    height: 120vh;
+  }
+  .h-additional {
+    height: 120vh;
+  }
+  .custom-bottom{
+    padding-bottom: 6rem;
+  }
+}
+
+@media (device-width: 414px){
+  .h-screen{
+    height: 75vh;
+  }
+  .h-additional {
+    height: 85vh;
+  }
+  .custom-bottom{
+    padding-bottom: 4rem;
+  }
+}
+
+@media (device-width: 853px){
+  .h-screen{
+    height: 75vh;
+  }
+  .h-additional {
+    height: 85vh;
+  }
+  .custom-bottom{
+    padding-bottom: 10rem;
+  }
+}
+
+@media (device-width: 414px){
+  .h-screen{
+    height: 110vh;
+  }
+  .h-additional {
+    height: 140vh;
+  }
   
 }
+
+@media (device-width: 344px){
+  .h-screen{
+    height: 120vh;
+  }
+  .h-additional {
+    height: 160vh;
+  }
+  
+}
+
+@media (min-device-width: 375px) and (max-device-width: 375px){
+  .h-screen{
+    height: 155vh;
+  }
+  .h-additional {
+    height: 205vh;
+  }
+  
+}
+
+@media (max-device-width: 320px){
+  .h-screen{
+    height: 155vh;
+  }
+  .h-additional {
+    height: 205vh;
+  }
+}
+
 
 /* canvas- styles */
 .canvas-loader {
