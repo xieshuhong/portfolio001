@@ -21,14 +21,13 @@ const Card = () => {
                 ]}
             />
             <CardItem
-                heading='CS Fundamentals'
+                heading='Cloud Services'
                 items={[
-                    'Data Structures',
-                    'Algorithms',
-                    'Operating Systems',
-                    'DBMS',
-                    'Object Oriented Programming',
-                    'Computer Networks',
+                    'Fundamental Analysis',
+                    'Technical Analysis',
+                    'Trading Strategies',
+                    'Financial Modeling',
+                    'Investments',
                 ]}
             />
             <CardItem
@@ -41,20 +40,6 @@ const Card = () => {
                     'Notion',
                 ]}
             />
-            <CardItem
-                heading='Financial Acumen'
-                items={[
-                    'Fundamental Analysis',
-                    'Technical Analysis',
-                    'Trading Strategies',
-                    'Financial Modeling',
-                    'Investments',
-                ]}
-            />
-            {/* <CardItem
-                heading='Areas of Interest'
-                items={['Problem Solving', 'Software Development', 'DevOps', 'Investments']}
-            /> */}
         </div>
     );
 };

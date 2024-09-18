@@ -18,58 +18,50 @@ const CardTab = () => {
         {
             label: "Programming Languages",
             value: "programming",
-            items: ['JavaScript', 'TypeScript', 'Java', 'Python'],
+            items: ['JavaScript', 'TypeScript', 'C#', 'Java', 'Python'],
         },
         {
-            label: "Frameworks/Libraries",
+            label: "Frameworks & Libraries",
             value: "frameworks",
             items: [
-                'React JS',
                 'Next JS',
+                'React JS',
+                'Vue.js',
+                'Angular',
                 'Tailwind CSS',
-                'Node JS',
+                'Node.js',
                 'Express',
-                'Framer Motion',
-                'Shadcn UI',
-                'Material UI', 'Chakra UI', 'Bootstrap',
+                'React Three Fiber',
+                'Spring',
+                '.NET Core/ASP.NET Core',
+                'ECharts'
             ],
         },
         {
-            label: "CS Fundamentals",
-            value: "cs-fundamentals",
+            label: "Cloud Services",
+            value: "cloud",
             items: [
-                'Data Structures',
-                'Algorithms',
-                'Operating Systems',
-                'DBMS (MySQL & MongoDB)',
-                'Object Oriented Programming',
-                'Computer Networks',
+                '(EC2, S3, RDS, Lambda, VPC, CloudFront, Route 53, ECR) in AWS',
+                '(Amplify, GuardDuty, Macie, CloudWatch, EventBridge) in AWS',
+                '(Beanstalk, Cloudformation, SNS, Kinesis, QuickSight) in AWS',
+                '(Virtual Machine, Blob Storage, SQL database, Azure Function) in Azure',
+                '(Virtual Network, Azure DNS, CDN, Azure App Service, Azure Security Center) in Azure',
+                '(Azure Monitor, Azure Event Grid, Azure Resource Manager (ARM) Templates, Azure Event Hubs) in Azure'
             ],
         },
         {
             label: "Version Control & Tools",
             value: "version-control",
-            items: ['Git', 'GitHub', 'GitLab', 'VS Code', 'Notion'],
-        },
-        {
-            label: "Financial Acumen",
-            value: "financial",
-            items: [
-                'Fundamental Analysis',
-                'Technical Analysis',
-                'Trading Strategies',
-                'Financial Modeling',
-                'Investments',
-            ],
-        },
+            items: ['Git', 'GitHub', 'GitLab', 'VS Code', 'Figma', 'Google Docs'],
+        }
     ];
 
     const TAGS = [
-        'React.js', 'TypeScript', 'JavaScript', 'TailWindCSS', 'MERN Stack', 'MongoDB', 'Node JS', 'Express', 'Python', 'Machine Learning', 'Java'
+        'JavaScript','TypeScript', 'React.js', 'Vue.js', 'Angular v11', 'TailWindCSS', 'MERN Stack', 'MySQL', 'MongoDB', 'Node.js', 'Express', 'Python', 'C#', 'Machine Learning', 'Java'
     ];
 
     const DURATION = 55000;
-    const ROWS = 5;
+    const ROWS = 2;
     const TAGS_PER_ROW = 12;
 
     const random = (min, max) => Math.floor(Math.random() * (max - min)) + min;
@@ -99,9 +91,7 @@ const CardTab = () => {
     return (
         <>
             <div>
-                {/* <div className="app"> */}
                 <header>
-                    {/* <h2 className={`${styles.sectionHeadText}`}>My Tech Stack</h2> */}
                     <div className="mb-4 text-4xl">
                         <AnimatedText text={'My Tech Stack'} />
                     </div>
@@ -134,96 +124,78 @@ const CardTab = () => {
                         ))}
                     </TabsHeader>
                     <TabsBody
-                        // animate={{
-                        //     initial: { y: 250 },
-                        //     mount: { y: 0 },
-                        //     unmount: { y: 250 },
-                        // }}
                         animate={{
                             initial: { opacity: 0, y: -250 },
                             mount: { opacity: 1, y: 0 },
                             unmount: { opacity: 0, y: 250 },
                         }}
-                        className='mt-6 mb-6'
-
-                    >
+                        className='mt-6 mb-6'>
                         {data.map(({ value, items }) => (
                             <TabPanel key={value} value={value} className='flex justify-center'>
-                                {/* <ul>
-                                {items.map((item, index) => (
-                                    <li key={index} className='flex justify-center'>{item}</li>
-                                ))}
-                            </ul> */}
-
                                 <div className='relative w-full px-4 mb-6 max-w-sm p-4 bg-white border border-gray-200 rounded-lg shadow hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700 transition-transform duration-300 ease-in-out transform hover:-translate-y-1 hover:scale-105 flex justify-center'>
                                     <style>
                                         {`
-          .gradient-border {
-            position: absolute;
-            content: '';
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: -1;
-            // background: linear-gradient(135deg, #b794f6, #81e6d9, #fbd38d, #f687b3, #a5b4fc, #90cdf4);
-            background: linear-gradient(45deg, #8257e5, #ff7f50, #ffa500, #da70d6, #00ced1, #3cb371);
-            background-size: 300% 300%;
-            animation: gradient-border 3s ease infinite;
-            border: 2px solid transparent; /* Hide default border */
-            border-radius: 8px;
-          }
+                                            .gradient-border {
+                                                position: absolute;
+                                                content: '';
+                                                top: 0;
+                                                left: 0;
+                                                width: 100%;
+                                                height: 100%;
+                                                pointer-events: none;
+                                                z-index: -1;
+                                                // background: linear-gradient(135deg, #b794f6, #81e6d9, #fbd38d, #f687b3, #a5b4fc, #90cdf4);
+                                                background: linear-gradient(45deg, #8257e5, #ff7f50, #ffa500, #da70d6, #00ced1, #3cb371);
+                                                background-size: 300% 300%;
+                                                animation: gradient-border 3s ease infinite;
+                                                border: 2px solid transparent; /* Hide default border */
+                                                border-radius: 8px;
+                                            }
 
-          @keyframes gradient-border {
-            0% {
-              background-position: 0% 50%;
-            }
-            50% {
-              background-position: 100% 50%;
-            }
-            100% {
-              background-position: 0% 50%;
-            }
-          }
-          
- .glazing-strip {
-            position: absolute;
-            top: -6px;
-            left: -6px;
-            right: -6px;
-            bottom: -6px;
-            border: 6px solid rgba(255, 255, 255, 0.5);
-            border-radius: 10px;
-            pointer-events: none;
-            z-index: -1;
-            box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
-            animation: pulsate 2s infinite;
-          }
+                                            @keyframes gradient-border {
+                                                0% {
+                                                background-position: 0% 50%;
+                                                }
+                                                50% {
+                                                background-position: 100% 50%;
+                                                }
+                                                100% {
+                                                background-position: 0% 50%;
+                                                }
+                                            }
+                                            
+                                    .glazing-strip {
+                                                position: absolute;
+                                                top: -6px;
+                                                left: -6px;
+                                                right: -6px;
+                                                bottom: -6px;
+                                                border: 6px solid rgba(255, 255, 255, 0.5);
+                                                border-radius: 10px;
+                                                pointer-events: none;
+                                                z-index: -1;
+                                                box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+                                                animation: pulsate 2s infinite;
+                                            }
 
-          @keyframes pulsate {
-            0% {
-              transform: scale(1);
-              opacity: 0.8;
-            }
-            50% {
-              transform: scale(1.05);
-              opacity: 1;
-            }
-            100% {
-              transform: scale(1);
-              opacity: 0.8;
-            }
-          }
+                                            @keyframes pulsate {
+                                                0% {
+                                                transform: scale(1);
+                                                opacity: 0.8;
+                                                }
+                                                50% {
+                                                transform: scale(1.05);
+                                                opacity: 1;
+                                                }
+                                                100% {
+                                                transform: scale(1);
+                                                opacity: 0.8;
+                                                }
+                                            }
 
-        `}
+                                            `}
                                     </style>
                                     <div className='gradient-border glazing-strip rounded-lg'></div>
-                                    {/* <div className='glazing-strip'></div> */}
-
-                                    {/* <h5 className='mb-2 text-2xl font-bold text-black  dark:text-gray-900'>
-                                    {heading}
-                                </h5> */}
                                     <p className=' text-white font-bold'>
                                         <ul>
                                             {items.map((item, index) => (

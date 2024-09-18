@@ -21,12 +21,6 @@ const Contact = () => {
 
   const [loading, setLoading] = useState(false);
 
-  const handleButtonClick = () => {
-    const phoneNumber = '+917067173410';
-    const whatsappUrl = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=Hello Shivam! I wanted to know about ...`;
-    window.open(whatsappUrl, '_blank');
-  };
-
 
   const handleChange = (e) => {
     // const { target } = e;
@@ -42,45 +36,53 @@ const Contact = () => {
     // prevent default otherwise browser will refresh it - default browser behaviour
     e.preventDefault();
     setLoading(true);
+    alert("Thank you. I will get back to you as soon as possible. If you didn't hear from me in 3 days, please contact me via LinkedIn!");
+    // reset form
+    setForm({
+      name: "",
+      email: "",
+      message: "",
+    });
+    setLoading(false);
 
-    emailjs
-      .send(
-        "service_4ybnci5", // service id
-        "template_2q7xtgd", // template id
-        {
-          from_name: form.name,
-          from_email: form.email,
-          to_name: "Zoe Xie",
-          to_email: "shivamraj.me21@rvce.edu.in",
-          message: form.message,
-        },
-        // EMAIL JS Public KEy
-        "SnwiKTmnafIda8xlW"
-      )
+    // emailjs
+    //   .send(
+    //     "service_4ybnci5", // service id
+    //     "template_2q7xtgd", // template id
+    //     {
+    //       from_name: form.name,
+    //       from_email: form.email,
+    //       to_name: "Zoe Xie",
+    //       to_email: "shivamraj.me21@rvce.edu.in",
+    //       message: form.message,
+    //     },
+    //     // EMAIL JS Public KEy
+    //     "SnwiKTmnafIda8xlW"
+    //   )
 
       // what happens when above executes - therefore .then will happen after that
-      .then(
-        () => {
-          setLoading(false);
-          alert("Thank you. I will get back to you as soon as possible.");
+      // .then(
+      //   () => {
+      //     setLoading(false);
+      //     alert("Thank you. I will get back to you as soon as possible.");
 
 
-          // reset form
-          setForm({
-            name: "",
-            email: "",
-            message: "",
-          });
-        },
+      //     // reset form
+      //     setForm({
+      //       name: "",
+      //       email: "",
+      //       message: "",
+      //     });
+      //   },
 
-        // if email was not sent
-        (error) => {
-          setLoading(false);
-          console.error(error);
+      //   // if email was not sent
+      //   (error) => {
+      //     setLoading(false);
+      //     console.error(error);
 
-          alert("Ahh, something went wrong. Please try again.");
-        }
-      );
+      //     alert("Ahh, something went wrong. Please try again.");
+      //   }
+      // );
   };
 
   return (
@@ -144,16 +146,6 @@ const Contact = () => {
             >
               {loading ? "Sending..." : "Send"}
             </button>
-
-
-            {/* <button
-              type="button"
-              className="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-5 rounded-xl outline-none w-fit flex items-center space-x-2"
-              onClick={handleButtonClick}
-            >
-              <RiWhatsappFill className="text-white text-xl mr-2" />
-              Contact on WhatsApp
-            </button> */}
           </div>
         </form>
 
