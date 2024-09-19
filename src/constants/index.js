@@ -231,10 +231,6 @@ const projects = [
         color: "green-text-gradient",
       },
       {
-        name: "ECharts",
-        color: "pink-text-gradient",
-      },
-      {
         name: "Java Spring Boot,",
         color: "orange-text-gradient",
       },
@@ -296,6 +292,10 @@ const projects = [
       {
         name: "Ngnix",
         color: "orange-text-gradient",
+      },
+      {
+        name: "ECharts",
+        color: "pink-text-gradient",
       },
     ],
     image: energy,

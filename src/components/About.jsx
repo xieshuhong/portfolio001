@@ -33,15 +33,15 @@ const About = () => {
                               </div>  
                   </motion.div>
                     <motion.p
-                        variants={fadeIn("up", "spring", 0.2, 1)}
-                        className='text-secondary text-[17px] max-w-xl leading-[40px] text-white'
+                        variants={fadeIn("up", "spring", 0.2, 0.7)}
+                        className='text-[17px] max-w-xl leading-[40px] text-white ml-3'
                     >
-                        I am a professional and enthusiastic programmer in my daily life. 
-                        I am a quick learner with a self-learning attitude. I love to learn and explore new technologies and am passionate about problem-solving. 
-                        I love almost all the stacks of web application development and love to make the web more open to the world. 
-                        My core skills are based on JavaScript,Java,Python, C# and I love to do most of the things using these Languages.
-                        I'm a quick learner and collaborate closely with clients to create efficient, scalable, and user-friendly solutions that solve
-                        real-world problems. And I'm available for any kind of job opportunity that suits my skills and interests.
+                      I am an enthusiastic programmer with a passion for learning and problem-solving,
+                      and a quick learner with a strong self-learning attitude, always eager to explore new technologies. 
+                      My expertise spans various stacks of web and mobile application development, and I am dedicated to making them more accessible and open to the world. 
+                      My core skills include JavaScript, Java, Python, and C#, and I enjoy leveraging these languages to create innovative solutions. 
+                      I collaborate closely with clients to develop efficient, scalable, and user-friendly solutions that address real-world problems. 
+                      I am open to job opportunities that align with my skills and interests.
                     </motion.p>
                </div>
             </div>
