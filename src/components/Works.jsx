@@ -94,15 +94,15 @@ const ProjectCard = ({
 const Works = () => {
   return (
     <>
-      <motion.div variants={textVariant()}>
+      {/* <motion.div variants={textVariant()}> */}
         <p className={`${styles.sectionSubText} `}>My work</p>
         <div className="text-4xl mt-2 mb-6">
           <AnimatedText text={'Projects'} />
         </div>
-      </motion.div>
+      {/* </motion.div> */}
 
       <div className='w-full flex'>
-        {/* <motion.p
+        {/* <motion.p''
           variants={fadeIn("up", "", 0, 1)}
           className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'
         > */}

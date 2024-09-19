@@ -19,6 +19,7 @@ const Hero = () => {
                       </div>  
                   </motion.div>
                   <section className="mt-10 ml-2">
+                  <motion.div variants={fadeIn("up", "", 0.2, 0.8)}>
                     <h1 className="text-3xl font-bold leading-10 text-white md:font-extrabold lg:text-[2rem] lg:leading-[3.5rem]">
                         Hello, <br />
                         This is {' '}
@@ -52,6 +53,7 @@ const Hero = () => {
                           <BsLinkedin size={30} className="transition-all text-pink-500 hover:scale-125 duration-300" />
                         </a>
                       </div>
+                  </motion.div>
                   </section>
               </div>
             </div>
@@ -68,6 +70,7 @@ const Hero = () => {
                 </div>
               </div>
               <div className="overflow-hidden border-t-[2px] border-indigo-900 px-4 lg:px-8 py-4 lg:py-8">
+              <motion.div variants={fadeIn("up", "", 0.2, 0.8)}>
                 <code className="font-mono text-xs md:text-sm lg:text-base">
                   <div className="blink">
                     <span className="mr-2 text-pink-500">const</span>
@@ -153,6 +156,7 @@ const Hero = () => {
                   <div><span className="ml-4 lg:ml-8 text-gray-400">{`};`}</span></div>
                   <div><span className="text-gray-400">{`};`}</span></div>
                 </code>
+              </motion.div>
               </div>
             </div>
           </div>
