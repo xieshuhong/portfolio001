@@ -4,7 +4,7 @@ import {
   VerticalTimelineElement,
 } from "react-vertical-timeline-component";
 import { motion } from "framer-motion";
-
+import { styles } from "../styles";
 import "react-vertical-timeline-component/style.min.css";
 import { experiences } from "../constants";
 import { SectionWrapper } from "../hoc";
@@ -59,8 +59,11 @@ const Experience = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
-        <div className="flex justify-center text-4xl mt-2">
-          <AnimatedText text={'Work Experience'} />
+        <div className="flex flex-col ">
+          <div className="flex justify-center text-4xl mt-2">
+            <AnimatedText text={'Work Experience'} />
+          </div>
+          <p className={`${styles.sectionSubText} flex justify-center text-4xl mt-2`}>With more than <AnimatedText text={'5'} /> years of experience working as a software developer</p>
         </div>
       </motion.div>
 
