@@ -52,7 +52,7 @@ const CardTab = () => {
         {
             label: "Version Control & Tools",
             value: "version-control",
-            items: ['Git', 'GitHub', 'GitLab', 'VS Code', 'Figma', 'Google Docs'],
+            items: ['Git', 'GitHub', 'GitLab', 'VS Code', 'Jira', 'Figma', 'Google Docs'],
         }
     ];
 
