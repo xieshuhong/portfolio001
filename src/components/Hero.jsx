@@ -89,10 +89,6 @@ const Hero = () => {
                     <span className="text-gray-400">{`['`}</span>
                     <span className="text-amber-300">JavaScript</span>
                     <span className="text-gray-400">{"', '"}</span>
-                    <span className="text-amber-300">Next.js</span>
-                    <span className="text-gray-400">{"', '"}</span>
-                    <span className="text-amber-300">Angular</span>
-                    <span className="text-gray-400">{"', '"}</span>
                     <span className="text-amber-300">Node.js</span>
                     <span className="text-gray-400">{"', '"}</span>
                     <span className="text-amber-300">Java</span>
