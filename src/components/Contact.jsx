@@ -97,7 +97,7 @@ const Contact = () => {
         <div className="text-4xl" >
           <AnimatedText text={'Contact Me'} />
         </div>
-        <p className={styles.sectionSubText}>My Email id: shuanglukuaile126@gmail.com</p>
+        {/* <p className={styles.sectionSubText}>My Email id: shuanglukuaile126@gmail.com</p> */}
 
         <form
           ref={formRef}

@@ -106,6 +106,8 @@ const Hero = () => {
                     <span className="text-amber-300">AWS</span>
                     <span className="text-gray-400">{"', '"}</span>
                     <span className="text-amber-300">Azure</span>
+                    <span className="text-gray-400">{"', '"}</span>
+                    <span className="text-amber-300">Solution Architect</span>
                     <span className="text-gray-400">{"'],"}</span>
                   </div>
                   <div>

@@ -53,7 +53,7 @@ const About = () => {
                   <img
                     src={sefie}
                     alt='web-development'
-                    className='h-[400px] object-contain rounded-full opacity-70'
+                    className='h-[400px] object-contain rounded-3xl'
                   />
                 </motion.p>
             </div>

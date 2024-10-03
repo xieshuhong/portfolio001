@@ -38,6 +38,12 @@ const CardTab = () => {
             ],
         },
         {
+            label: "Certifications",
+            value: "certifications",
+            items: ['AWS Certified DevOps Engineer – Professional', 'Microsoft Certified: Azure Solutions Architect Expert', 
+                'Microsoft Certified: Azure Administrator Associate', 'Microsoft Certified: Azure AI Engineer Associate'],
+        },
+        {
             label: "Cloud Services",
             value: "cloud",
             items: [
@@ -45,8 +51,8 @@ const CardTab = () => {
                 '(Amplify, GuardDuty, Macie, CloudWatch, EventBridge) in AWS',
                 '(Beanstalk, Cloudformation, SNS, Kinesis, QuickSight) in AWS',
                 '(Virtual Machine, Blob Storage, SQL database, Azure Function) in Azure',
-                '(Virtual Network, Azure DNS, CDN, Azure App Service, Azure Security Center) in Azure',
-                '(Azure Monitor, Azure Event Grid, Azure Resource Manager (ARM) Templates, Azure Event Hubs) in Azure'
+                '(Virtual Network, Azure DNS, CDN, Azure App Service) in Azure',
+                '(Azure Resource Manager (ARM) Templates, Azure Event Hubs) in Azure'
             ],
         },
         {
@@ -132,7 +138,7 @@ const CardTab = () => {
                         className='mt-6 mb-6'>
                         {data.map(({ value, items }) => (
                             <TabPanel key={value} value={value} className='flex justify-center'>
-                                <div className='relative w-full px-4 mb-6 max-w-sm p-4 bg-white border border-gray-200 rounded-lg shadow hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700 transition-transform duration-300 ease-in-out transform hover:-translate-y-1 hover:scale-105 flex justify-center'>
+                                <div className='relative w-full px-4 mb-6 max-w-2xl p-4 bg-white border border-gray-200 rounded-lg shadow hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700 transition-transform duration-300 ease-in-out transform hover:-translate-y-1 hover:scale-105 flex justify-center'>
                                     <style>
                                         {`
                                             .gradient-border {
