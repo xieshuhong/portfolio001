@@ -32,7 +32,7 @@ const CardTab = () => {
                 'Node.js',
                 'Express',
                 'React Three Fiber',
-                'Spring',
+                'Java Spring',
                 '.NET Core/ASP.NET Core',
                 'ECharts'
             ],

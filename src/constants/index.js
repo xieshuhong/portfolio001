@@ -188,7 +188,7 @@ const testimonials = [
 
 const projects = [
   {
-    name: "IoT-Enabled Smart Metering System",
+    name: "IoT-Enabled Smart Metering Application",
     description:
       "Integrated IoT devices using MQTT for real-time communication, and implemented an IoT-enabled smart metering system encompassing power modules, voltage, current sampling and alarms," +
       "it achieved 30% reduction in power usage per household",
@@ -218,7 +218,7 @@ const projects = [
     image: summarize,
   },
   {
-    name: "OwlEye Smart Control and Monitoring System",
+    name: "OwlEye Smart Control and Monitoring Application",
     description:
       "The IoT system designed to enhance energy management efficiency and reliability, offering real-time monitoring and control over various infrastructure devices.",
     tags: [
@@ -243,9 +243,9 @@ const projects = [
     deployment_link: "https://projects-portfolio-omega.vercel.app/iot_platform",
   },
   {
-    name: "Flight Schedule System",
+    name: "Flight Schedule Application",
     description:
-      "Developed and maintained a flight schedule system that simulates ticket inquiries and bookings" +
+      "Developed and maintained a flight schedule system that simulates ticket inquiries and bookings" + " " +
       "Debugged software issues and performed problem resolutions to meet project deadlines",
     tags: [
       {
@@ -273,7 +273,7 @@ const projects = [
     image: plane,
   },
   {
-    name: "Energy Consumption System",
+    name: "Energy Consumption Application",
     description:
       "It tracks and reports the annual electricity energy consumption figures in different industry, offering a comprehensive view of the energy landscape in some regions",
     tags: [
