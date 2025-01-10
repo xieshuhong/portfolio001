@@ -117,12 +117,13 @@ const technologies = [
 const experiences = [
   {
     title: "Software Developer",
-    company_name: "Data for Good YYC",
+    company_name: "Nexix Inc.",
     icon: data,
     iconBg: "#383E56",
-    date: "Apr 2024 - Jun 2024",
+    date: "Oct 2024 - present",
     points: [
-      "Analyze event locations against student campus distributions to find the most accessible spots.",
+      "Contributed to front-end development using Angular 2+ to create dynamic and responsive user interfaces.",
+      "Designed and developed applications using Java, and MySQL, ensuring scalability and robust performance."
     ],
   },
   {
