@@ -18,7 +18,7 @@ const CardTab = () => {
         {
             label: "Programming Languages",
             value: "programming",
-            items: ['JavaScript', 'TypeScript', 'C#', 'Java', 'Python'],
+            items: ['JavaScript', 'TypeScript', 'Java', 'Python', 'C#'],
         },
         {
             label: "Frameworks & Libraries",
