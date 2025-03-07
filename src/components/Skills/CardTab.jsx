@@ -24,10 +24,10 @@ const CardTab = () => {
             label: "Frameworks & Libraries",
             value: "frameworks",
             items: [
+                'Angular',
                 'Next JS',
                 'React JS',
                 'Vue.js',
-                'Angular',
                 'Tailwind CSS',
                 'Node.js',
                 'Express',

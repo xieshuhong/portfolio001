@@ -120,7 +120,7 @@ const experiences = [
     company_name: "Nexix Inc.",
     icon: data,
     iconBg: "#383E56",
-    date: "Oct 2024 - present",
+    date: "Oct 2024 - Jan 2025",
     points: [
       "Contributed to front-end development using Angular 2+ to create dynamic and responsive user interfaces.",
       "Designed and developed applications using Java, and MySQL, ensuring scalability and robust performance."

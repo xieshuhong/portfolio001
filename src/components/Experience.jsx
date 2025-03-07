@@ -63,7 +63,7 @@ const Experience = () => {
           <div className="flex justify-center text-4xl mt-2">
             <AnimatedText text={'Work Experience'} />
           </div>
-          <p className={`${styles.sectionSubText} flex justify-center text-4xl mt-2`}>With more than 5 years of experience working as a software developer</p>
+          <p className={`${styles.sectionSubText} flex justify-center text-4xl mt-2`}>With more than 6 years of experience working as a software developer</p>
         </div>
       </motion.div>
 
