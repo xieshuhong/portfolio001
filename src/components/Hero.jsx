@@ -30,13 +30,13 @@ const Hero = () => {
                       </h1>
 
                       <div className="my-12 flex items-center gap-5">
-                        <a
+                        {/* <a
                           href={personalData.github}
                           target='_blank'
                           className="transition-all text-pink-500 hover:scale-125 duration-300"
                         >
                           <BsGithub size={30} />
-                        </a>
+                        </a> */}
                       </div>
 
                       <div className="flex items-center gap-3">
