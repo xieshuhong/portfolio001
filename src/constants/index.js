@@ -8,6 +8,7 @@ import {
   mongodb,
   git,
   threejs,
+  iot,
   data,
   delixi,
   spider,
@@ -115,6 +116,18 @@ const technologies = [
 ];
 
 const experiences = [
+    {
+    title: "Technical Skills Development",
+    company_name: "None.",
+    icon: iot,
+    iconBg: "#383E56",
+    date: "Jan 2025 – Present",
+    points: [
+      "Collaborating with the founder to translate business requirements into technical specifications and agile development milestones.",
+      "Enrolling in advanced coursework on AWS Certified Solutions Architect and .NET Microservices to deepen cloud architecture expertise.",
+      "Studying modern IoT communication patterns, including MQTT protocol design and real-time data pipeline best practices."
+    ],
+  },
   {
     title: "Software Developer",
     company_name: "Nexix Inc.",
@@ -122,7 +135,7 @@ const experiences = [
     iconBg: "#383E56",
     date: "Oct 2024 - Jan 2025",
     points: [
-      "Contributed to front-end development using Angular 2+ to create dynamic and responsive user interfaces.",
+      "Contributed to front-end development using Angular to create dynamic and responsive user interfaces.",
       "Designed and developed applications using Java, and MySQL, ensuring scalability and robust performance."
     ],
   },

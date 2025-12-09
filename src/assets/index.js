@@ -3,6 +3,7 @@ import s from "./s.png";
 import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
+import iot from "./iot.jpg";
 import data from "./data.jpg";
 import delixi from "./delixi.jpg";
 import spider from './spider.png';
@@ -49,6 +50,7 @@ export {
   logo,
   plane,
   s,
+  iot,
   data,
   delixi,
   spider,
