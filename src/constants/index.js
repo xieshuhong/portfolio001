@@ -116,18 +116,18 @@ const technologies = [
 ];
 
 const experiences = [
-    {
-    title: "Technical Skills Development",
-    company_name: "None.",
-    icon: iot,
-    iconBg: "#383E56",
-    date: "Jan 2025 – Present",
-    points: [
-      "Collaborating with the founder to translate business requirements into technical specifications and agile development milestones.",
-      "Enrolling in advanced coursework on AWS Certified Solutions Architect and .NET Microservices to deepen cloud architecture expertise.",
-      "Studying modern IoT communication patterns, including MQTT protocol design and real-time data pipeline best practices."
-    ],
-  },
+  //   {
+  //   title: "Software Developer",
+  //   company_name: "None.",
+  //   icon: iot,
+  //   iconBg: "#383E56",
+  //   date: "Jan 2025 – Present",
+  //   points: [
+  //     "Collaborating with the founder to translate business requirements into technical specifications and agile development milestones.",
+  //     "Enrolling in advanced coursework on AWS Certified Solutions Architect and .NET Microservices to deepen cloud architecture expertise.",
+  //     "Studying modern IoT communication patterns, including MQTT protocol design and real-time data pipeline best practices."
+  //   ],
+  // },
   {
     title: "Software Developer",
     company_name: "Nexix Inc.",
