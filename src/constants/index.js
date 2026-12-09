@@ -116,18 +116,18 @@ const technologies = [
 ];
 
 const experiences = [
-  //   {
-  //   title: "Software Developer",
-  //   company_name: "None.",
-  //   icon: iot,
-  //   iconBg: "#383E56",
-  //   date: "Jan 2025 – Present",
-  //   points: [
-  //     "Collaborating with the founder to translate business requirements into technical specifications and agile development milestones.",
-  //     "Enrolling in advanced coursework on AWS Certified Solutions Architect and .NET Microservices to deepen cloud architecture expertise.",
-  //     "Studying modern IoT communication patterns, including MQTT protocol design and real-time data pipeline best practices."
-  //   ],
-  // },
+    {
+    title: "Software Developer",
+    company_name: "SyvTech Solutions",
+    icon: iot,
+    iconBg: "#383E56",
+    date: "Jan 2025 – Present",
+    points: [
+      "Collaborated closely with clients to understand business needs, gather feedback, and quickly iterate on solutions, ensuring high satisfaction and alignment with project goals.",
+      "Developed and deployed robust REST APIs, enabling seamless integration with third-party systems and enhancing data exchange capabilities",
+      "Introduced and maintained Playwright for end-to-end testing, automating and validating the user experience across multiple browsers and environments, contributing to high-quality production-ready releases."
+    ],
+  },
   {
     title: "Software Developer",
     company_name: "Nexix Inc.",
