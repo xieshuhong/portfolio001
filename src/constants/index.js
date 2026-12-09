@@ -8,7 +8,7 @@ import {
   mongodb,
   git,
   threejs,
-  iot,
+  syv,
   data,
   delixi,
   spider,
@@ -119,7 +119,7 @@ const experiences = [
     {
     title: "Software Developer",
     company_name: "SyvTech Solutions",
-    icon: iot,
+    icon: syv,
     iconBg: "#383E56",
     date: "Jan 2025 – Present",
     points: [
