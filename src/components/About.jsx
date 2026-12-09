@@ -39,7 +39,7 @@ const About = () => {
                       I am an enthusiastic programmer with a passion for learning and problem-solving,
                       and a quick learner with a strong self-learning attitude, always eager to explore new technologies. 
                       My expertise spans various stacks of web and mobile application development, and I am dedicated to making them more accessible and open to the world. 
-                      My core skills include JavaScript, Java, Python, and C#, and I enjoy leveraging these languages to create innovative solutions. 
+                      and I enjoy leveraging these languages to create innovative solutions. 
                       I collaborate closely with clients to develop efficient, scalable, and user-friendly solutions that address real-world problems. 
                       I am open to job opportunities that align with my skills and interests.
                     </motion.p>
