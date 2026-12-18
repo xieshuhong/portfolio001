@@ -146,7 +146,7 @@ const Hero = () => {
                   </div>
                   <div>
                     <span className="ml-12 lg:ml-24 text-cyan-400">this.</span>
-                    <span className="mr-2 text-white">a_good_team_player.</span>
+                    <span className="mr-2 text-white">a_good_team_player</span>
                     {/* <span className="mr-2 text-amber-300">&gt;=</span>
                     <span className="text-orange-400">10</span> */}
                   </div>
