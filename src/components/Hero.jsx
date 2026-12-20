@@ -116,12 +116,17 @@ const Hero = () => {
                     <span className="text-gray-400">,</span>
                   </div>
                   <div>
-                    <span className="ml-4 lg:ml-8 mr-2 text-white">quickLearner:</span>
+                    <span className="ml-4 lg:ml-8 mr-2 text-white">problemSolver:</span>
                     <span className="text-orange-400">true</span>
                     <span className="text-gray-400">,</span>
                   </div>
                   <div>
-                    <span className="ml-4 lg:ml-8 mr-2 text-white">problemSolver:</span>
+                    <span className="ml-4 lg:ml-8 mr-2 text-white">aGoodTeamPlayer:</span>
+                    <span className="text-orange-400">true</span>
+                    <span className="text-gray-400">,</span>
+                  </div>
+                  <div>
+                    <span className="ml-4 lg:ml-8 mr-2 text-white">quickLearner:</span>
                     <span className="text-orange-400">true</span>
                     <span className="text-gray-400">,</span>
                   </div>
@@ -146,7 +151,13 @@ const Hero = () => {
                   </div>
                   <div>
                     <span className="ml-12 lg:ml-24 text-cyan-400">this.</span>
-                    <span className="mr-2 text-white">a_good_team_player</span>
+                    <span className="mr-2 text-white">aGoodTeamPlayer</span>
+                    <span className="mr-2 text-amber-300">&gt;=</span>
+                    <span className="text-orange-400">10</span>
+                  </div>
+                  <div>
+                    <span className="ml-12 lg:ml-24 text-cyan-400">this.</span>
+                    <span className="mr-2 text-white">quickLearner</span>
                     {/* <span className="mr-2 text-amber-300">&gt;=</span>
                     <span className="text-orange-400">10</span> */}
                   </div>
